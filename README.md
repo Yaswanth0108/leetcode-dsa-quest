@@ -74,6 +74,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0496-next-greater-element-i) |
 | [0819-most-common-word](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0819-most-common-word) |
+| [0904-fruit-into-baskets](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0992-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1122-relative-sort-array) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -99,6 +100,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0904-fruit-into-baskets](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0992-subarrays-with-k-different-integers) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
@@ -118,6 +120,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0628-maximum-product-of-three-numbers) |
 | [0739-daily-temperatures](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0739-daily-temperatures) |
 | [0819-most-common-word](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0819-most-common-word) |
+| [0904-fruit-into-baskets](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0904-fruit-into-baskets) |
 | [0908-smallest-range-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0908-smallest-range-i) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0992-subarrays-with-k-different-integers) |
 | [1051-height-checker](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1051-height-checker) |
