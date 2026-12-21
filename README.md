@@ -70,6 +70,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0013-roman-to-integer) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0496-next-greater-element-i) |
 | [0819-most-common-word](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0819-most-common-word) |
 | [1122-relative-sort-array](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1122-relative-sort-array) |
@@ -82,6 +83,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0013-roman-to-integer](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0020-valid-parentheses) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0819-most-common-word](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0819-most-common-word) |
 | [1154-day-of-the-year](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1154-day-of-the-year) |
 | [1859-sorting-the-sentence](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1859-sorting-the-sentence) |
@@ -90,6 +92,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Counting
 |  |
