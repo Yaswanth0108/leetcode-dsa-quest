@@ -19,16 +19,17 @@ class Solution {
 
             while (freq.size() > k) {
                 int leftVal = nums[left];
-                int updated = freq.get(leftVal) - 1;
-                if (updated == 0) {
+                int updated = freq.get(leftVal)-1;
+                if(updated==0){
                     freq.remove(leftVal);
-                } else {
-                    freq.put(leftVal, updated);
+                }
+                else{
+                    freq.put(leftVal,updated);
                 }
                 left++;
             }
 
-            count += right - left + 1;
+            count+=right-left+1;
         }
 
         return count;
