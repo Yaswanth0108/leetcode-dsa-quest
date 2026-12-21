@@ -76,6 +76,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0819-most-common-word](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0819-most-common-word) |
 | [1122-relative-sort-array](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1122-relative-sort-array) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## String
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [1154-day-of-the-year](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1154-day-of-the-year) |
 | [1859-sorting-the-sentence](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Sliding Window
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Counting
 |  |
 | ------- |
