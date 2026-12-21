@@ -77,6 +77,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0904-fruit-into-baskets](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0992-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1122-relative-sort-array) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1248-count-number-of-nice-subarrays) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## String
@@ -102,6 +103,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0992-subarrays-with-k-different-integers) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1248-count-number-of-nice-subarrays) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Counting
@@ -125,6 +127,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0992-subarrays-with-k-different-integers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0992-subarrays-with-k-different-integers) |
 | [1051-height-checker](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1122-relative-sort-array) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Stack
 |  |
@@ -181,6 +184,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0628-maximum-product-of-three-numbers) |
 | [0908-smallest-range-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0908-smallest-range-i) |
 | [1154-day-of-the-year](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1154-day-of-the-year) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1248-count-number-of-nice-subarrays) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Trie
@@ -215,4 +219,8 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 |  |
 | ------- |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+## Prefix Sum
+|  |
+| ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1248-count-number-of-nice-subarrays) |
 <!---LeetCode Topics End-->
