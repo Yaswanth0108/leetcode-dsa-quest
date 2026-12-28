@@ -102,6 +102,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0209-minimum-size-subarray-sum](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0209-minimum-size-subarray-sum) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0713-subarray-product-less-than-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0713-subarray-product-less-than-k) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0904-fruit-into-baskets](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0992-subarrays-with-k-different-integers) |
@@ -123,6 +124,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | [0496-next-greater-element-i](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0503-next-greater-element-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0628-maximum-product-of-three-numbers) |
+| [0713-subarray-product-less-than-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0739-daily-temperatures) |
 | [0819-most-common-word](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0819-most-common-word) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
@@ -204,6 +206,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 | ------- |
 | [0069-sqrtx](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0713-subarray-product-less-than-k) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Newton's Method
 |  |
@@ -229,6 +232,7 @@ A structured repository tracking my progress through the official [LeetCode DSA 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0713-subarray-product-less-than-k) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Yaswanth0108/leetcode-dsa-quest/tree/master/1248-count-number-of-nice-subarrays) |
 ## Queue
